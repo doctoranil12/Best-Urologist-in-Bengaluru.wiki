@@ -12,8 +12,8 @@ Expertise in Treating Urological Tumors
 
 Treating urological tumors requires precision, advanced skills, and careful monitoring. Dr. Anil Kumar T is known for his ability to manage such cases using modern medical techniques. His focus remains on delivering effective treatment while preserving patient comfort and dignity.
 
-Patients looking for the [**Best Urologist in chickpet**]
-(https://dranilkumarturoonco.com/) trust his experience in handling sensitive and complex tumor-related conditions with professionalism and care.
+Patients looking for the [**Best Urologist in chickpet**
+(https://dranilkumarturoonco.com/)]trust his experience in handling sensitive and complex tumor-related conditions with professionalism and care.
 
 Advanced Minimally Invasive Techniques
 
